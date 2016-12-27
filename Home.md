@@ -5,6 +5,8 @@ all the functionalities of the regular Selenium with Appium specific features.
 
 # Get started!
 
+  - [Tech stack](https://github.com/appium/java-client/blob/master/docs/Tech-stack.md)
+
   - [Installing the project](https://github.com/appium/java-client/blob/master/docs/Installing-the-project.md)
 
   - [The starting of an Android app](https://github.com/appium/java-client/blob/master/docs/The-starting-of-an-Android-app.md)
@@ -18,6 +20,8 @@ all the functionalities of the regular Selenium with Appium specific features.
   - [Page objects](https://github.com/appium/java-client/blob/master/docs/Page-objects.md)
 
   - [The event firing](https://github.com/appium/java-client/blob/master/docs/The-event_firing.md)
+
+  - [Functions](https://github.com/appium/java-client/blob/master/docs/Functions.md)
 
  
 # Get involved
