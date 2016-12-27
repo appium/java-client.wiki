@@ -27,3 +27,5 @@ all the functionalities of the regular Selenium with Appium specific features.
   - [Note for developers](https://github.com/appium/java-client/blob/master/docs/Note-for-developers.md)
 
   - [How to propose a PR](https://github.com/appium/java-client/blob/master/docs/How-to-propose-a-PR.md)
+
+[Archive](https://github.com/appium/java-client/wiki/Archive-v4.1.2)
