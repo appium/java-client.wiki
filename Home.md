@@ -7,15 +7,11 @@ all the functionalities of the regular Selenium with Appium specific features.
 
   - [Tech stack](https://github.com/appium/java-client/blob/master/docs/Tech-stack.md)
 
-  - [Installing the project](https://github.com/appium/java-client/blob/master/docs/Installing-the-project.md)
-
-  - [The starting of an Android app](https://github.com/appium/java-client/blob/master/docs/The-starting-of-an-Android-app.md)
-
-  - [The starting of an iOS-app](https://github.com/appium/java-client/blob/master/docs/The-starting-of-an-iOS-app.md)
+  - [Installing the project](https://github.com/appium/java-client?tab=readme-ov-file#add-appium-java-client-to-your-test-framework)
 
   - [The starting of an app using Appium node server started programmatically](https://github.com/appium/java-client/blob/master/docs/The-starting-of-an-app-using-Appium-node-server-started-programmatically.md)
 
-  - [Touch actions](https://github.com/appium/java-client/blob/master/docs/Touch-actions.md)
+  - [Automating Complex Gestures with the W3C Actions API](https://appiumpro.com/editions/29-automating-complex-gestures-with-the-w3c-actions-api)
 
   - [Page objects](https://github.com/appium/java-client/blob/master/docs/Page-objects.md)
 
